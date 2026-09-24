@@ -1,3 +1,5 @@
+
+
 # xwlm
 
 A TUI for managing your Wayland monitors. Supports Hyprland, Sway, and River.
@@ -20,6 +22,8 @@ No more hand-editing `monitors.conf`.
 ```sh
 curl -fsSL https://x34-dzt.github.io/xwlm/install.sh | bash
 ```
+
+The script installs to `~/.local/bin`; add that directory to your `PATH` if it is not already.
 
 **crates.io:**
 ```sh
